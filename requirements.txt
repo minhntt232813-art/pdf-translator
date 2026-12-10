@@ -1,0 +1,4 @@
+anthropic>=2.3
+openai>=2.0
+pymupdf>=1.26,<2
+gradio>=5
